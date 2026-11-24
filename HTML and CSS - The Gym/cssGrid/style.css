@@ -1,0 +1,24 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+.wrapper{
+    --gap: 16px;
+    --item-height: 100px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap);
+    max-width: 800px;
+    margin: 0 auto;
+    border: 2px solid red;
+    padding-bottom: calc(var(--item-height) / 2 + var(--gap) / 2);
+}
+.item{
+    height: var(--item-height);
+    border: 2px solid;
+}
+.item:nth-child(even of .item){
+    transform: translateY(calc(50% + var(--gap) / 2));
+}

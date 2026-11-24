@@ -1,0 +1,42 @@
+<!-- Simple Tip Calculator
+
+Task:
+
+Build a simple tip and meal calculator that takes user inputs and displays the calculated total on the page.
+
+
+Structure:
+
+-   2 <input type="number"> fields: one for the bill amount and one for the tip percentage.
+-   A <button> labeled “Calculate”.
+-   An empty <div> or <span> container to display the final calculation result.
+
+Behaviour:
+
+-   Use a single click listener on the calculation button.
+-   Read the text values from both input fields using the .value property.
+-   Calculate the total cost (Bill + (Bill  Tip Percentage / 100)) using standard math operations.
+-   Update the output container's text content dynamically to display the final amount. -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Calculated Meal-Amount</h1>
+    <input id='amount' placeholder="Meal amount">
+    <input id='tip' placeholder="Tip percentage">
+    <br/>
+    <br/>
+    <div id="total"></div>
+    <button id="button">Calculate</button>
+    <script src="script.js"></script>
+</body>
+</html>

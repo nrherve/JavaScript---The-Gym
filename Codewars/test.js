@@ -27,19 +27,29 @@
 // console.log(typeof(object));
 //______________________________________
 
-const target = { a: 1, b: 2 };
-const source = { b: 4, c: 5 };
+// const target = { a: 1, b: 2 };
+// const source = { b: 4, c: 5 };
 
-const returnedTarget = Object.assign(target, source);
+// const returnedTarget = Object.assign(target, source);
 
-console.log(target);
-// Expected output: Object { a: 1, b: 4, c: 5 }
+// console.log(target);
+// // Expected output: Object { a: 1, b: 4, c: 5 }
 
-console.log(returnedTarget === target);
-// Expected output: true
+// console.log(returnedTarget === target);
+// // Expected output: true
 
-console.log(returnedTarget === source);
-// Expected output: False
+// console.log(returnedTarget === source);
+// // Expected output: False
 
-console.log(returnedTarget);
-console.log(source);
+// console.log(returnedTarget);
+// console.log(source);
+
+// ____________________________________________________
+
+const student = {
+    name: "Herve",
+    greet(){
+        console.log(`Hello mr ${this.name}`)
+    }
+}
+setTimeout(student.greet.bind(student), 2000)
